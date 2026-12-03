@@ -23,7 +23,7 @@ const CFG = {
   adminPort: Number(process.env.ADMIN_PORT) || 0, // 0 yoki PORT bilan bir xil bo'lsa - bitta serverda ikkalasi
   adminUrl: (process.env.ADMIN_URL || "").trim().replace(/\/+$/, ""),
   botToken: (process.env.BOT_TOKEN || "9297358998:AAFTbAcN_k6eipSrWk_bS2OndupUfUFdvhM").trim(),
-  webappUrl: (process.env.WEBAPP_URL || "").trim().replace(/\/+$/, ""),
+  webappUrl: (process.env.WEBAPP_URL || "").trim().replace(/\/+$/, "srv-dc8kc8k9v7es739fgml0"),
   adminUser: process.env.ADMIN_USER || "abubakir",
   adminPass: process.env.ADMIN_PASS || "12345izaz",
   adminChatId: (process.env.ADMIN_CHAT_ID || "").trim(),
