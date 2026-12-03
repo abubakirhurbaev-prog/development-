@@ -1,0 +1,14 @@
+{
+  "name": "telegram-online-dokon",
+  "version": "1.0.0",
+  "description": "Telegram bot + mini-app online do'kon va admin panel (paketlarsiz, Node 22+)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server.js"
+  },
+  "engines": {
+    "node": ">=22.5"
+  },
+  "license": "UNLICENSED",
+  "private": true
+}
