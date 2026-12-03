@@ -22,10 +22,10 @@ const CFG = {
   port: Number(process.env.PORT) || 3000,
   adminPort: Number(process.env.ADMIN_PORT) || 0, // 0 yoki PORT bilan bir xil bo'lsa - bitta serverda ikkalasi
   adminUrl: (process.env.ADMIN_URL || "").trim().replace(/\/+$/, ""),
-  botToken: (process.env.BOT_TOKEN || "").trim(),
+  botToken: (process.env.BOT_TOKEN || "9297358998:AAFTbAcN_k6eipSrWk_bS2OndupUfUFdvhM").trim(),
   webappUrl: (process.env.WEBAPP_URL || "").trim().replace(/\/+$/, ""),
-  adminUser: process.env.ADMIN_USER || "admin",
-  adminPass: process.env.ADMIN_PASS || "admin123",
+  adminUser: process.env.ADMIN_USER || "abubakir",
+  adminPass: process.env.ADMIN_PASS || "12345izaz",
   adminChatId: (process.env.ADMIN_CHAT_ID || "").trim(),
 };
 const SPLIT = CFG.adminPort > 0 && CFG.adminPort !== CFG.port; // admin alohida saytda
